@@ -1,36 +1,44 @@
 '''Contents'''
 *'''[[ Home | Home ]]'''
-*'''changelog'''
-**[[ Changelog Consensus Changelog | Consensus Changelog ]]
-**[[ Changelog Runtime Changelog | Runtime Changelog ]]
-**[[ Changelog Shared Changelog | Shared Changelog ]]
-**[[ Changelog Shared Modules Changelog | Shared Modules Changelog ]]
-**[[ Changelog Persistence Changelog 1 | Persistence Changelog 1 ]]
-**[[ Changelog Persistence Changelog 2 | Persistence Changelog 2 ]]
-**[[ Changelog P2P Changelog | P2P Changelog ]]
-**[[ Changelog Rpc Changelog | Rpc Changelog ]]
-**[[ Changelog Utility Changelog | Utility Changelog ]]
-*'''consensus'''
-**[[ Consensus Protocol State Sync | Protocol State Sync ]]
-*'''runtime'''
-**[[ Runtime Readme | Readme ]]
+*'''guides'''
+**'''telemetry'''
+***[[ Telemetry Readme | Readme ]]
+*'''repository'''
+**[[ Repository Issue Template | Issue Template ]]
+**[[ Repository Pull Request Template | Pull Request Template ]]
 *'''shared'''
-**[[ Shared Protocol State Hash | Protocol State Hash ]]
-**[[ Shared Flows Readme | Flows Readme ]]
 **[[ Shared Readme | Readme ]]
+**[[ Shared Flows Readme | Flows Readme ]]
+**[[ Shared Protocol State Hash | Protocol State Hash ]]
 *'''shared'''
 **'''modules'''
 ***[[ Modules Readme | Readme ]]
-*'''guides'''
-**'''releases'''
-***[[ Releases Readme | Readme ]]
-*'''guides'''
-**'''roadmap'''
-***[[ Roadmap Readme | Readme ]]
+*'''changelog'''
+**[[ Changelog Shared Modules Changelog | Shared Modules Changelog ]]
+**[[ Changelog Shared Changelog | Shared Changelog ]]
+**[[ Changelog P2P Changelog | P2P Changelog ]]
+**[[ Changelog Rpc Changelog | Rpc Changelog ]]
+**[[ Changelog Runtime Changelog | Runtime Changelog ]]
+**[[ Changelog Utility Changelog | Utility Changelog ]]
+**[[ Changelog Persistence Changelog 2 | Persistence Changelog 2 ]]
+**[[ Changelog Persistence Changelog 1 | Persistence Changelog 1 ]]
+**[[ Changelog Consensus Changelog | Consensus Changelog ]]
 *'''guides'''
 **'''development'''
 ***[[ Development Faq | Faq ]]
 ***[[ Development Readme | Readme ]]
+*'''guides'''
+**'''roadmap'''
+***[[ Roadmap Readme | Readme ]]
+*'''guides'''
+**'''dependencies'''
+***[[ Dependencies Readme | Readme ]]
+*'''guides'''
+**'''releases'''
+***[[ Releases Readme | Readme ]]
+*'''guides'''
+**'''demos'''
+***[[ Demos Iteration Three End To End | Iteration Three End To End ]]
 *'''guides'''
 **'''contributing'''
 ***[[ Contributing Readme | Readme ]]
@@ -38,34 +46,24 @@
 *'''guides'''
 **'''learning'''
 ***[[ Learning Readme | Readme ]]
-*'''guides'''
-**'''dependencies'''
-***[[ Dependencies Readme | Readme ]]
-*'''guides'''
-**'''demos'''
-***[[ Demos Iteration Three End To End | Iteration Three End To End ]]
-*''''''
-**[[  Home | Home ]]
+*'''p2p'''
+**[[ P2P Readme | Readme ]]
+*'''rpc'''
+**[[ Rpc Readme | Readme ]]
+*'''runtime'''
+**[[ Runtime Readme | Readme ]]
+*'''utility'''
+**[[ Utility Readme | Readme ]]
+**[[ Utility Protocol Session | Protocol Session ]]
+**[[ Utility Protocol Relay | Protocol Relay ]]
 *'''persistence'''
-**[[ Persistence Protocol State Hash | Protocol State Hash ]]
 **[[ Persistence Readme | Readme ]]
+**[[ Persistence Protocol State Hash | Protocol State Hash ]]
 *'''persistence'''
 **'''indexer'''
 ***[[ Indexer Readme | Readme ]]
-*'''p2p'''
-**[[ P2P Readme | Readme ]]
-*'''repository'''
-**[[ Repository Pull Request Template | Pull Request Template ]]
-**[[ Repository Issue Template | Issue Template ]]
-*'''guides'''
-**'''telemetry'''
-***[[ Telemetry Readme | Readme ]]
 *'''build'''
 **'''config'''
 ***[[ Config Readme | Readme ]]
-*'''rpc'''
-**[[ Rpc Readme | Readme ]]
-*'''utility'''
-**[[ Utility Readme | Readme ]]
-**[[ Utility Protocol Relay | Protocol Relay ]]
-**[[ Utility Protocol Session | Protocol Session ]]
+*'''consensus'''
+**[[ Consensus Protocol State Sync | Protocol State Sync ]]
