@@ -2,14 +2,6 @@
 *'''[[ Home | Home ]]'''
 *'''Changelog'''
 **[[ Changelog Consensus | Consensus ]]
-**[[ Changelog Utility | Utility ]]
-**[[ Changelog Consensus | Consensus ]]
-**[[ Changelog Shared | Shared ]]
-**[[ Changelog Runtime | Runtime ]]
-**[[ Changelog P2P | P2P ]]
-**[[ Changelog Rpc | Rpc ]]
-**[[ Changelog Shared Modules | Shared Modules ]]
-**[[ Changelog Persistence | Persistence ]]
 **[[ Changelog Runtime | Runtime ]]
 **[[ Changelog Shared | Shared ]]
 **[[ Changelog Shared Modules | Shared Modules ]]
@@ -19,80 +11,55 @@
 **[[ Changelog Utility | Utility ]]
 *'''Consensus'''
 **[[ Consensus State Sync Protocol | State Sync Protocol ]]
-**[[ Consensus State Sync Protocol | State Sync Protocol ]]
-*'''Utility'''
-**[[ Utility Session Protocol | Session Protocol ]]
-**[[ Utility Readme | Readme ]]
-**[[ Utility Relay Protocol | Relay Protocol ]]
-**[[ Utility Readme | Readme ]]
-**[[ Utility Relay Protocol | Relay Protocol ]]
-**[[ Utility Session Protocol | Session Protocol ]]
-*'''Guides'''
-**'''Learning'''
-***[[ Learning Readme | Readme ]]
-***[[ Learning Readme | Readme ]]
-*'''Rpc'''
-**[[ Rpc Readme | Readme ]]
-**[[ Rpc Readme | Readme ]]
-*'''Guides'''
-**'''Roadmap'''
-***[[ Roadmap Readme | Readme ]]
-***[[ Roadmap Readme | Readme ]]
-*'''Guides'''
-**'''Dependencies'''
-***[[ Dependencies Readme | Readme ]]
-***[[ Dependencies Readme | Readme ]]
-*'''Guides'''
-**'''Contributing'''
-***[[ Contributing Community Guide | Community Guide ]]
-***[[ Contributing Readme | Readme ]]
-***[[ Contributing Readme | Readme ]]
-***[[ Contributing Community Guide | Community Guide ]]
-*'''Persistence'''
-**[[ Persistence State Hash Protocol | State Hash Protocol ]]
-**[[ Persistence Readme | Readme ]]
-**[[ Persistence State Hash Protocol | State Hash Protocol ]]
-**[[ Persistence Readme | Readme ]]
-*'''Guides'''
-**'''Telemetry'''
-***[[ Telemetry Readme | Readme ]]
-***[[ Telemetry Readme | Readme ]]
+*'''Runtime'''
+**[[ Runtime Readme | Readme ]]
+*'''Shared'''
+**[[ Shared State Hash Protocol | State Hash Protocol ]]
+**[[ Shared Flows Readme | Flows Readme ]]
+**[[ Shared Readme | Readme ]]
 *'''Shared'''
 **'''Modules'''
 ***[[ Modules Readme | Readme ]]
-***[[ Modules Readme | Readme ]]
-*'''Build'''
-**'''Config'''
-***[[ Config Readme | Readme ]]
-***[[ Config Readme | Readme ]]
 *'''Guides'''
-**'''Demos'''
-***[[ Demos Iteration Three End To End | Iteration Three End To End ]]
-***[[ Demos Iteration Three End To End | Iteration Three End To End ]]
-*'''Shared'''
-**[[ Shared State Hash Protocol | State Hash Protocol ]]
-**[[ Shared Flows Readme | Flows Readme ]]
-**[[ Shared Readme | Readme ]]
-**[[ Shared State Hash Protocol | State Hash Protocol ]]
-**[[ Shared Flows Readme | Flows Readme ]]
-**[[ Shared Readme | Readme ]]
-*'''P2P'''
-**[[ P2P Readme | Readme ]]
-**[[ P2P Readme | Readme ]]
+**'''Releases'''
+***[[ Releases Readme | Readme ]]
+*'''Guides'''
+**'''Roadmap'''
+***[[ Roadmap Readme | Readme ]]
 *'''Guides'''
 **'''Development'''
 ***[[ Development Faq | Faq ]]
 ***[[ Development Readme | Readme ]]
-***[[ Development Faq | Faq ]]
-***[[ Development Readme | Readme ]]
 *'''Guides'''
-**'''Releases'''
-***[[ Releases Readme | Readme ]]
-***[[ Releases Readme | Readme ]]
+**'''Contributing'''
+***[[ Contributing Readme | Readme ]]
+***[[ Contributing Community Guide | Community Guide ]]
+*'''Guides'''
+**'''Learning'''
+***[[ Learning Readme | Readme ]]
+*'''Guides'''
+**'''Dependencies'''
+***[[ Dependencies Readme | Readme ]]
+*'''Guides'''
+**'''Demos'''
+***[[ Demos Iteration Three End To End | Iteration Three End To End ]]
+*'''Persistence'''
+**[[ Persistence State Hash Protocol | State Hash Protocol ]]
+**[[ Persistence Readme | Readme ]]
 *'''Persistence'''
 **'''Indexer'''
 ***[[ Indexer Readme | Readme ]]
-***[[ Indexer Readme | Readme ]]
-*'''Runtime'''
-**[[ Runtime Readme | Readme ]]
-**[[ Runtime Readme | Readme ]]
+*'''P2P'''
+**[[ P2P Readme | Readme ]]
+*'''Guides'''
+**'''Telemetry'''
+***[[ Telemetry Readme | Readme ]]
+*'''Build'''
+**'''Config'''
+***[[ Config Readme | Readme ]]
+*'''Rpc'''
+**[[ Rpc Readme | Readme ]]
+*'''Utility'''
+**[[ Utility Readme | Readme ]]
+**[[ Utility Relay Protocol | Relay Protocol ]]
+**[[ Utility Session Protocol | Session Protocol ]]
