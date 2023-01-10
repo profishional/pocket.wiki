@@ -5,26 +5,46 @@ All notable changes to this module will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-TODO: consolidate `persistence/docs/CHANGELOG` and `persistence/CHANGELOG.md`
-
 ## [Unreleased]
 
-## [0.0.0.12] - 2022-12-15
+## [0.0.0.18] - 2023-01-03
+
+- Renamed `InitParams` to `InitGenesisParams`
+
+## [0.0.0.17] - 2023-01-03
+
+- Added missing `ActorType` in `GetAllXXXX()` functions
+- Updated to new `PoolNames` enums
+- Using `Enum.FriendlyName()` instead of `Enum.String()` for `PoolNames` enums (backward compatibility + flexibility)
+- Updated `InitParams` so that Params can be initialized from a `GenesisState` and not just hardcoded
+- Refactored default values sourcing (test_artifacts for tests)
+- Updated tests
+- Consolidated `persistence/docs/CHANGELOG` and `persistence/CHANGELOG.md` into `persistence/docs/CHANGELOG`
+
+## [0.0.0.16] - 2022-12-21
+
+- Updated to use centralized config and genesis
+- Updated to use `Account` struct now under `coreTypes`
+- Tended for the TODO "// TODO (Andrew) genericize the genesis population logic for actors #149" in `persistence/genesis.go`
+- Updated tests to use the new config and genesis handling
+- Updated statetest hashes to reflect updated genesis state
+
+## [0.0.0.15] - 2022-12-15
 
 - Remove `SetProposalBlock` and local vars to keep proposal state
 - Add `proposerAddr` to the `Commit` function
 - Move the `PostgresContext` struct to `context.db`
 
-## [0.0.0.11] - 2022-12-14
+## [0.0.0.14] - 2022-12-14
 
 - Moved Actor related getters from `genesis.go` to `actor.go`
 - Added `GetAllStakedActors()` that returns all Actors
 
-## [0.0.0.10] - 2022-12-06
+## [0.0.0.13] - 2022-12-06
 
 - Changed the scope of `TransactionExists` from the `PostgresContext` to the `PersistenceModule`
 
-## [0.0.0.9] - 2022-11-30
+## [0.0.0.13] - 2022-11-30
 
 Core StateHash changes
 
@@ -63,7 +83,7 @@ KVStore changes
 - Modified `GetAll` to return both `keys` and `values`
 - Turned off badger logging options since it’s noisy
 
-## [0.0.0.8] - 2022-11-15
+## [0.0.0.12] - 2022-11-15
 
 - Rename `GetBlockHash` to `GetBlockHashAtHeight`
 - Reduce visibility scope of `IndexTransactions` to `indexTransactions`
@@ -73,15 +93,79 @@ KVStore changes
 - Added `ReleaseWriteContext` placeholder
 - Replaced `ResetContext` with `Release`
 
-## [0.0.0.7] - 2022-11-01
+## [0.0.0.11] - 2022-11-08
+
+- Changed the following exported functions to lowercase non-exported functions
+- [./pocket/persistence/]
+  - GetActor
+  - GetActorFromRow
+  - GetChainsForActor
+  - SetActorStakeAmount
+  - GetActorStakeAmount
+  - GetCtxAndTx
+  - GetCtx
+  - SetValidatorStakedTokens
+  - GetValidatorStakedTokens
+- [./pocket/persistence/types]
+  - ProtocolActorTableSchema
+  - ProtocolActorChainsTableSchema
+  - SelectChains
+  - ReadyToUnstake
+  - InsertChains
+  - UpdateUnstakingHeight
+  - UpdateStakeAmount
+  - UpdatePausedHeight
+  - UpdateUnstakedHeightIfPausedBefore
+  - AccToAccInterface
+  - TestInsertParams
+  - AccountOrPoolSchema
+  - InsertAcc
+  - SelectBalance
+- [./pocket/persistence/test]
+  - GetGenericActor
+  - NewTestGenericActor
+
+## [0.0.0.10] - 2022-11-01
 
 - Ported over storing blocks and block components to the Persistence module from Consensus and Utility modules
 - Encapsulated `TxIndexer` logic to the persistence context only
 
-## [0.0.0.6] - 2022-10-06
+
+## [0.0.0.9] - 2022-10-19
+
+- Fixed `ToPersistenceActors()` by filling all structure fields
+- Deprecated `BaseActor` -> `Actor`
+- Changed default actor type to `ActorType_Undefined`
+
+
+## [0.0.0.8] - 2022-10-12
+
+### [#235](https://github.com/pokt-network/pocket/pull/235) Config and genesis handling
+
+- Updated to use `RuntimeMgr`
+- Made `PersistenceModule` struct unexported
+- Updated tests and mocks
+- Removed some cross-module dependencies
+- Added `TxIndexer` sub-package (previously in Utility Module)
+- Added `TxIndexer` to both `PersistenceModule` and `PersistenceContext`
+- Implemented `TransactionExists` and `StoreTransaction`
+
+## [0.0.0.7] - 2022-10-06
 
 - Don't ignore the exit code of `m.Run()` in the unit tests
 - Fixed several broken unit tests related to type casting
+
+
+
+## [0.0.0.6] - 2022-09-30
+
+- Removed no-op `DeleteActor` code
+- Consolidated `CHANGELOG`s into one under `persistence/docs`
+- Consolidated `README`s into one under `persistence/docs`
+- Deprecated `persMod.ResetContext()` for -> `persRWContext.ResetContext()` for more appropriate encapsulation
+- Added ticks to CHANGELOG.md
+- Removed reference to Utility Mod's `BigIntToString()` and used internal `BigIntToString()`
+
 
 ## [0.0.0.5] - 2022-09-14
 
@@ -140,7 +224,7 @@ Deprecate PrePersistence
 
 ## [0.0.0.1] - 2022-07-05
 
-Pocket Persistence 1st Iteration (<https://github.com/pokt-network/pocket/pull/73>)
+Pocket Persistence 1st Iteration (https://github.com/pokt-network/pocket/pull/73)
 
 # Added
 
@@ -155,4 +239,4 @@ Pocket Persistence 1st Iteration (<https://github.com/pokt-network/pocket/pull/7
 - Library / infrastructure for persistence unit fuzz testing
 - Tests triggered via `make test_persistence`
 
-<!-- GITHUB_WIKI: changelog/persistence_1 -->
+<!-- GITHUB_WIKI: changelog/persistence -->

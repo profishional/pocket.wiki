@@ -17,8 +17,7 @@
 **[[ Changelog Rpc | Rpc ]]
 **[[ Changelog Runtime | Runtime ]]
 **[[ Changelog Utility | Utility ]]
-**[[ Changelog Persistence 2 | Persistence 2 ]]
-**[[ Changelog Persistence 1 | Persistence 1 ]]
+**[[ Changelog Persistence | Persistence ]]
 **[[ Changelog Consensus | Consensus ]]
 *'''Guides'''
 **'''Development'''
